@@ -33,7 +33,7 @@
 		"esbuild": "^0.28.2",
 		"eslint": "^10.17.0",
 		"prettier": "^3.10.3",
-		"rollup": "^4.71.1",
+		"rollup": "^5.1.0",
 		"rollup-plugin-chrome-extension": "^3.6.15",
 		"rollup-plugin-empty-dir": "^1.0.5",
 		"tslib": "^2.9.1",
